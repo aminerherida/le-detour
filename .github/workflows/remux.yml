@@ -27,10 +27,13 @@ jobs:
           ls -la *.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: video-final
+          name: leger
           path: |
-            LE_DETOUR.mp4
             LE_DETOUR_leger.mp4
             planche.png
             son.txt
             info.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plein
+          path: LE_DETOUR.mp4
