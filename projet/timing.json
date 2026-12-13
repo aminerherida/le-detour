@@ -1,0 +1,152 @@
+{
+ "duree_voix": 76.07,
+ "lignes": [
+  {
+   "id": "L1-2",
+   "debut": 0.5,
+   "fin": 4.9,
+   "voix": "narrateur",
+   "texte": "Mon père fait vingt minutes de détour, tous les matins. Et il m'a interdit de demander pourquoi."
+  },
+  {
+   "id": "L2b",
+   "debut": 5.35,
+   "fin": 10.23,
+   "voix": "narrateur",
+   "texte": "Vingt minutes de plus, chaque matin. Dans la voiture, personne ne disait un mot."
+  },
+  {
+   "id": "L3",
+   "debut": 10.73,
+   "fin": 14.23,
+   "voix": "narrateur",
+   "texte": "Le GPS dit « à gauche ». Lui, il tourne à droite. Toujours."
+  },
+  {
+   "id": "L4",
+   "debut": 14.73,
+   "fin": 17.33,
+   "voix": "narrateur",
+   "texte": "Pendant deux ans, j'ai cru qu'il faisait exprès pour m'énerver."
+  },
+  {
+   "id": "L4b",
+   "debut": 17.73,
+   "fin": 21.68,
+   "voix": "narrateur",
+   "texte": "Moi, je râlais. Lui, il ne répondait jamais. Il serrait juste le volant."
+  },
+  {
+   "id": "L5",
+   "debut": 22.23,
+   "fin": 24.23,
+   "voix": "narrateur",
+   "texte": "Un matin, j'ai fait semblant de dormir."
+  },
+  {
+   "id": "L6",
+   "debut": 24.78,
+   "fin": 27.03,
+   "voix": "narrateur",
+   "texte": "Il a coupé la radio. Il a monté le son du GPS."
+  },
+  {
+   "id": "L7",
+   "debut": 27.18,
+   "fin": 28.92,
+   "voix": "narrateur",
+   "texte": "Et il a tourné à droite."
+  },
+  {
+   "id": "MERE",
+   "debut": 31.52,
+   "fin": 35.82,
+   "voix": "mere",
+   "texte": "Fais demi-tour, mon cœur. Je te ramène à la maison."
+  },
+  {
+   "id": "L9",
+   "debut": 37.42,
+   "fin": 40.77,
+   "voix": "narrateur",
+   "texte": "C'était pas la voix du GPS. C'était celle de ma mère."
+  },
+  {
+   "id": "L10",
+   "debut": 41.22,
+   "fin": 43.92,
+   "voix": "narrateur",
+   "texte": "Elle l'avait enregistrée pour rire, l'été avant l'hôpital."
+  },
+  {
+   "id": "L11",
+   "debut": 44.42,
+   "fin": 46.07,
+   "voix": "narrateur",
+   "texte": "Il ne reste que douze phrases d'elle."
+  },
+  {
+   "id": "L12",
+   "debut": 46.57,
+   "fin": 49.17,
+   "voix": "narrateur",
+   "texte": "Et la plus longue, elle la dit seulement quand on se trompe."
+  },
+  {
+   "id": "L13",
+   "debut": 49.77,
+   "fin": 52.17,
+   "voix": "narrateur",
+   "texte": "Alors mon père se trompe. Tous les matins. Vingt minutes."
+  },
+  {
+   "id": "L14",
+   "debut": 52.52,
+   "fin": 55.22,
+   "voix": "narrateur",
+   "texte": "Juste pour qu'elle lui dise encore qu'elle le ramène à la maison."
+  },
+  {
+   "id": "L14b",
+   "debut": 56.12,
+   "fin": 60.68,
+   "voix": "narrateur",
+   "texte": "Et moi, j'avais râlé pendant deux ans. Pour vingt minutes qu'il passait avec elle."
+  },
+  {
+   "id": "L15",
+   "debut": 61.88,
+   "fin": 63.63,
+   "voix": "narrateur",
+   "texte": "Ce matin, j'ai eu mon permis."
+  },
+  {
+   "id": "L15b",
+   "debut": 64.13,
+   "fin": 67.88,
+   "voix": "narrateur",
+   "texte": "Il m'a donné les clés sans rien dire. Juste : « Prends ton temps. »"
+  },
+  {
+   "id": "L16a",
+   "debut": 68.48,
+   "fin": 70.18,
+   "voix": "narrateur",
+   "texte": "Première fois seul dans la voiture."
+  },
+  {
+   "id": "L16b",
+   "debut": 70.63,
+   "fin": 72.48,
+   "voix": "narrateur",
+   "texte": "Le GPS a dit « à gauche »."
+  },
+  {
+   "id": "L17",
+   "debut": 74.88,
+   "fin": 76.07,
+   "voix": "narrateur",
+   "texte": "J'ai tourné à droite."
+  }
+ ]
+}
