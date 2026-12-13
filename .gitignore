@@ -1,0 +1,6 @@
+.env
+*.key
+node_modules/
+frames/
+*.tmp
+__pycache__/
