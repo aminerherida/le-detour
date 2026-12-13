@@ -220,6 +220,24 @@ put('foley', last + 0.2, clac(), .8, -.3); ev('CLAC_RETOUR_1', last + 0.2, 'sfx/
 put('gps', 0.05, gps_avert(), 1.0); ev('GPS_BIP_OUVERTURE', 0.05, 'sfx/gps', "Bip d'instruction GPS (ding-dong)")
 put('gps', 10.40, gps_avert(), 0.9); ev('GPS_BIP_L3', 10.40, 'sfx/gps', 'Bip GPS juste avant « Le GPS dit à gauche »')
 
+# --- vrais enregistrements CC0 (Openverse/Freesound) : remplacent les versions synthetisees. Voir audio/openverse/CREDITS.md
+def _ech(f, dur=None, fort=False):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', 'audio/openverse/' + f, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout
+    x = np.frombuffer(raw, dtype=np.float32).astype(np.float64)
+    if dur is not None and len(x) > int(dur * SR):
+        n = int(dur * SR)
+        if fort:  # fenetre la plus energique
+            e = uniform_filter1d(x ** 2, n)[n // 2: len(x) - n // 2]; i = int(np.argmax(e))
+        else: i = 0
+        x = x[i:i + n]
+    f = min(len(x) // 4, int(.03 * SR)); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
+    return norm(x)
+def essuie(d=0.55): return habitacle(_ech('essuie.mp3', 1.1, True), .15)
+def cles(): return habitacle(_ech('cles.mp3', 1.6, True), .2)
+def portiere(): return habitacle(_ech('porte.mp3', 1.6), .15)
+def reniflement(): return habitacle(_ech('reniflement.mp3'), .2)
+def soupir(): return habitacle(_ech('soupir.mp3', 2.8, True), .2)
+
 # 2) Montage des matins (L4b) : pluie plus forte, essuie-glaces, soupir ; L5 : froissement (il fait semblant de dormir)
 for k, t in enumerate([17.85, 19.05, 20.25]):
     put('foley', t, essuie(), .45, .1)
